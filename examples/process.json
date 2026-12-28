@@ -1,0 +1,46 @@
+{
+  "name": "Angebotsbearbeitung – Handwerksbetrieb (synthetisches Beispiel)",
+  "assumptions": {
+    "volume": 60,
+    "rate": 35,
+    "setup": 900,
+    "recurring": 65
+  },
+  "steps": [
+    {
+      "name": "Anfrage erfassen",
+      "role": "Vertrieb",
+      "before": 8,
+      "after": 3,
+      "automation": "E-Mail → strukturiertes Formular"
+    },
+    {
+      "name": "Unterlagen prüfen",
+      "role": "Technik",
+      "before": 12,
+      "after": 6,
+      "automation": "Checkliste mit Vollständigkeitsregeln"
+    },
+    {
+      "name": "Angebot vorbereiten",
+      "role": "Vertrieb",
+      "before": 24,
+      "after": 12,
+      "automation": "Vorlage + Datenübernahme"
+    },
+    {
+      "name": "Fachliche Freigabe",
+      "role": "Leitung",
+      "before": 10,
+      "after": 10,
+      "automation": "Manuelle Entscheidung beibehalten"
+    },
+    {
+      "name": "Versand dokumentieren",
+      "role": "Vertrieb",
+      "before": 6,
+      "after": 2,
+      "automation": "CRM-Status automatisch aktualisieren"
+    }
+  ]
+}

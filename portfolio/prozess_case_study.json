@@ -1,0 +1,97 @@
+{
+  "name": "Angebotsbearbeitung – Handwerksbetrieb (synthetisches Beispiel)",
+  "assumptions": {
+    "volume": 60,
+    "rate": 35,
+    "setup": 900,
+    "recurring": 65
+  },
+  "steps": [
+    {
+      "name": "Anfrage erfassen",
+      "role": "Vertrieb",
+      "before": 8,
+      "after": 3,
+      "automation": "E-Mail → strukturiertes Formular"
+    },
+    {
+      "name": "Unterlagen prüfen",
+      "role": "Technik",
+      "before": 12,
+      "after": 6,
+      "automation": "Checkliste mit Vollständigkeitsregeln"
+    },
+    {
+      "name": "Angebot vorbereiten",
+      "role": "Vertrieb",
+      "before": 24,
+      "after": 12,
+      "automation": "Vorlage + Datenübernahme"
+    },
+    {
+      "name": "Fachliche Freigabe",
+      "role": "Leitung",
+      "before": 10,
+      "after": 10,
+      "automation": "Manuelle Entscheidung beibehalten"
+    },
+    {
+      "name": "Versand dokumentieren",
+      "role": "Vertrieb",
+      "before": 6,
+      "after": 2,
+      "automation": "CRM-Status automatisch aktualisieren"
+    }
+  ],
+  "metrics": {
+    "before_min": 60.0,
+    "after_min": 33.0,
+    "delta_min": 27.0,
+    "hours_month": 27.0,
+    "gross_month": 945.0,
+    "net_month": 880.0,
+    "net_year": 9660.0,
+    "payback_months": 1.0227272727272727,
+    "reduction_pct": 45.0,
+    "steps": [
+      {
+        "name": "Anfrage erfassen",
+        "role": "Vertrieb",
+        "before": 8.0,
+        "after": 3.0,
+        "automation": "E-Mail → strukturiertes Formular"
+      },
+      {
+        "name": "Unterlagen prüfen",
+        "role": "Technik",
+        "before": 12.0,
+        "after": 6.0,
+        "automation": "Checkliste mit Vollständigkeitsregeln"
+      },
+      {
+        "name": "Angebot vorbereiten",
+        "role": "Vertrieb",
+        "before": 24.0,
+        "after": 12.0,
+        "automation": "Vorlage + Datenübernahme"
+      },
+      {
+        "name": "Fachliche Freigabe",
+        "role": "Leitung",
+        "before": 10.0,
+        "after": 10.0,
+        "automation": "Manuelle Entscheidung beibehalten"
+      },
+      {
+        "name": "Versand dokumentieren",
+        "role": "Vertrieb",
+        "before": 6.0,
+        "after": 2.0,
+        "automation": "CRM-Status automatisch aktualisieren"
+      }
+    ],
+    "baseline_cost_month": 2100.0,
+    "target_cost_month": 1220.0
+  },
+  "status": "synthetische Annahmen"
+}

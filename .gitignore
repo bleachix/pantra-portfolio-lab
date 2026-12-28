@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+.env.*
+!.env.example
+*.log
+.pytest_cache/
+playwright-report/
+test-results/
+.idea/
+.vscode/

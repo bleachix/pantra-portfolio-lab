@@ -1,0 +1,92 @@
+test_bpmn (test_engine.EngineTests.test_bpmn) ... ok
+test_dashboard_filter (test_engine.EngineTests.test_dashboard_filter) ... ok
+test_dashboard_invalid (test_engine.EngineTests.test_dashboard_invalid) ... ok
+test_dashboard_math (test_engine.EngineTests.test_dashboard_math) ... ok
+test_dashboard_semicolon (test_engine.EngineTests.test_dashboard_semicolon) ... ok
+test_demo_files (test_engine.EngineTests.test_demo_files) ... ok
+test_ifc_structure_warning (test_engine.EngineTests.test_ifc_structure_warning) ... ok
+test_invalid_upload (test_engine.EngineTests.test_invalid_upload) ... ok
+test_missing_document (test_engine.EngineTests.test_missing_document) ... ok
+test_process_invalid (test_engine.EngineTests.test_process_invalid) ... ok
+test_process_math (test_engine.EngineTests.test_process_math) ... ok
+test_process_negative (test_engine.EngineTests.test_process_negative) ... ok
+test_reference_evidence (test_engine.EngineTests.test_reference_evidence) ... ok
+test_search (test_engine.EngineTests.test_search) ... ok
+test_bad_request (test_http.APITests.test_bad_request) ... ok
+test_demo_analyze_search (test_http.APITests.test_demo_analyze_search) ... ok
+test_demo_dashboard (test_http.APITests.test_demo_dashboard) ... ok
+test_demo_process_export (test_http.APITests.test_demo_process_export) ... ok
+test_foreign_origin (test_http.APITests.test_foreign_origin) ... ok
+test_home_static (test_http.APITests.test_home_static) ... ok
+test_path_traversal (test_http.APITests.test_path_traversal) ... ok
+test_bad_file_does_not_discard_other_files (test_release.ReleaseTests.test_bad_file_does_not_discard_other_files) ... ok
+test_csv_row_limit (test_release.ReleaseTests.test_csv_row_limit) ... ok
+test_invalid_search_rows (test_release.ReleaseTests.test_invalid_search_rows) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.615s
+
+OK
+[Portfolio] "POST /api/analyze HTTP/1.1" 400 -
+[Portfolio] "GET /api/demo/construction HTTP/1.1" 200 -
+[Portfolio] "POST /api/analyze HTTP/1.1" 200 -
+[Portfolio] "POST /api/search HTTP/1.1" 200 -
+[Portfolio] "GET /api/demo/dashboard HTTP/1.1" 200 -
+[Portfolio] "POST /api/dashboard HTTP/1.1" 200 -
+[Portfolio] "GET /api/demo/process HTTP/1.1" 200 -
+[Portfolio] "POST /api/process HTTP/1.1" 200 -
+[Portfolio] "POST /api/bpmn HTTP/1.1" 200 -
+[Portfolio] "GET /api/demo/process HTTP/1.1" 403 -
+[Portfolio] "GET / HTTP/1.1" 200 -
+[Portfolio] "GET /app.js HTTP/1.1" 200 -
+[Portfolio] "GET /style.css HTTP/1.1" 200 -
+[Portfolio] "GET /../README.md HTTP/1.1" 404 -
+{
+  "construction": {
+    "files": 4,
+    "readable": 4,
+    "required": 4,
+    "present": 4,
+    "errors": 1,
+    "warnings": 0
+  },
+  "process": {
+    "hours_month": 27.0,
+    "net_month": 880.0,
+    "net_year": 9660.0,
+    "payback_months": 1.0227272727272727
+  },
+  "dashboard": {
+    "revenue": 555600.0,
+    "costs": 450800.0,
+    "result": 104800.0,
+    "margin_pct": 18.862491000719942,
+    "utilization_pct": 85.68004793289394
+  }
+}
+
+ monthly_kpi
+monat | umsatz | kosten | ergebnis | marge_prozent | auslastung_prozent | kunden
+2026-01 | 38500.00 | 32400.00 | 6100.00 | 15.84 | 81.60 | 42
+2026-02 | 40200.00 | 33450.00 | 6750.00 | 16.79 | 82.68 | 44
+2026-03 | 42100.00 | 34600.00 | 7500.00 | 17.81 | 83.85 | 45
+2026-04 | 41800.00 | 34700.00 | 7100.00 | 16.99 | 81.68 | 45
+2026-05 | 44500.00 | 36000.00 | 8500.00 | 19.10 | 85.19 | 47
+2026-06 | 46800.00 | 37400.00 | 9400.00 | 20.09 | 87.05 | 50
+2026-07 | 47400.00 | 38400.00 | 9000.00 | 18.99 | 85.71 | 51
+2026-08 | 46100.00 | 38350.00 | 7750.00 | 16.81 | 82.98 | 50
+2026-09 | 49200.00 | 39650.00 | 9550.00 | 19.41 | 87.59 | 54
+2026-10 | 51800.00 | 41100.00 | 10700.00 | 20.66 | 88.59 | 56
+2026-11 | 52700.00 | 41950.00 | 10750.00 | 20.40 | 89.47 | 57
+2026-12 | 54500.00 | 42800.00 | 11700.00 | 21.47 | 89.68 | 59
+
+ portfolio_summary
+umsatz | kosten | ergebnis | marge_prozent | auslastung_prozent | kunden_durchschnitt
+555600.00 | 450800.00 | 104800.00 | 18.86 | 85.68 | 50.00
+Showcase: scenario calculations and generated-output DOM harness passed (not browser E2E)
+
+Verification date: 2026-12-28.
+JavaScript syntax checks passed.
+Browser end-to-end: not run, no working local Chromium executable; download blocked.
+Ollama and vendor-platform integrations: not live-tested.
+CI configured; remote CI status not yet verified.

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="390" viewBox="0 0 1000 390" role="img" aria-labelledby="title desc">
+<title id="title">Pantra Portfolio Lab architecture</title><desc id="desc">The browser sends HTTP JSON to a local Python server. The engine executes construction, process and business analytics. Optional Ollama receives retrieved passages.</desc>
+<rect width="1000" height="390" rx="20" fill="#f3f6f7"/>
+<g font-family="Arial,sans-serif" fill="#153444">
+<text x="35" y="46" font-size="24" font-weight="bold">Local, modular architecture</text><text x="35" y="70" font-size="14" fill="#476675">One browser UI, three reproducible workflows · synthetic demo data</text>
+<rect x="28" y="102" width="208" height="136" rx="12" fill="#183c50"/><text x="47" y="140" fill="white" font-size="19" font-weight="bold">Browser UI</text><text x="47" y="165" fill="#c6dce4" font-size="15">HTML · CSS · JS</text><text x="47" y="191" fill="#c6dce4" font-size="14">Uploads, inputs, rendering</text>
+<rect x="277" y="102" width="206" height="136" rx="12" fill="#26726d"/><text x="296" y="140" fill="white" font-size="19" font-weight="bold">Python server</text><text x="296" y="165" fill="#d2eeea" font-size="15">HTTP JSON · localhost</text><text x="296" y="191" fill="#d2eeea" font-size="14">API routing & validation</text>
+<path d="M236 170 H277 M483 170 H524" stroke="#719299" stroke-width="3"/><path d="M269 165 l8 5-8 5 M516 165 l8 5-8 5" fill="#719299"/>
+<rect x="524" y="102" width="448" height="228" rx="12" fill="white" stroke="#d7e5e9"/><text x="543" y="130" font-size="20" font-weight="bold">Processing engine</text>
+<rect x="543" y="145" width="409" height="49" rx="7" fill="#e1f1ef"/><text x="555" y="165" font-size="15" font-weight="bold">Construction Intelligence</text><text x="555" y="183" font-size="13">PDF/text · extraction · rules · retrieval</text>
+<rect x="543" y="202" width="409" height="49" rx="7" fill="#e9eff4"/><text x="555" y="222" font-size="15" font-weight="bold">Process Transformation Studio</text><text x="555" y="240" font-size="13">IST/SOLL · scenario math · BPMN export</text>
+<rect x="543" y="259" width="409" height="49" rx="7" fill="#e9eff4"/><text x="555" y="279" font-size="15" font-weight="bold">Business Performance Dashboard</text><text x="555" y="297" font-size="13">CSV schema · aggregation · KPI output</text>
+<rect x="277" y="259" width="206" height="71" rx="10" fill="#f5f8f9" stroke="#b6cfd1"/><path d="M380 238 V259" stroke="#719299" stroke-width="2" stroke-dasharray="4 4"/><text x="296" y="284" font-size="15" font-weight="bold">Ollama (optional)</text><text x="296" y="306" font-size="13">Grounded local response</text>
+<text x="35" y="357" font-size="13" fill="#476675">No public API or cloud deployment · browser state is temporary · no production authentication</text>
+</g></svg>

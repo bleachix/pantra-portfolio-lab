@@ -1,0 +1,70 @@
+{
+  "name": "Pantra – Anfrageprüfung (Demo)",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "bbaed8b6-b587-4072-857d-51d4d8762a75",
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "return [{json: {projekt:'Musterquartier Nord', email:'demo@example.invalid', unterlagen:['Grundriss'], freigabe:false}}];"
+      },
+      "id": "b5a20709-c53b-447b-8b56-462c9bcd12d6",
+      "name": "Synthetische Anfrage",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        240,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "return items.map(({json}) => { const soll = ['Grundriss','Leistungsverzeichnis','AIA']; const fehlt = soll.filter(x => !json.unterlagen.includes(x)); return {json:{...json, fehlt, status: fehlt.length ? 'Rückfrage erforderlich' : 'Manuelle Freigabe erforderlich', versand_erlaubt:false}}; });"
+      },
+      "id": "32e95c14-f058-48b2-a928-00319ddbfc75",
+      "name": "Vollständigkeit prüfen",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        500,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Manual Trigger": {
+      "main": [
+        [
+          {
+            "node": "Synthetische Anfrage",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Synthetische Anfrage": {
+      "main": [
+        [
+          {
+            "node": "Vollständigkeit prüfen",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  }
+}

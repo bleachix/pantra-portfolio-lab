@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="de">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Pantra Portfolio Lab</title><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head>
+<body>
+<div class="shell">
+<aside class="sidebar">
+  <a class="brand" href="#home"><span class="mark">P</span><span>pantra<span class="brand-sub">portfolio lab</span></span></a>
+  <div class="side-label">WORKSPACE</div>
+  <nav>
+    <button data-view="home" class="nav active"><span class="nav-icon">⌂</span> Übersicht</button>
+    <button data-view="construction" class="nav"><span class="nav-icon">▤</span> Construction</button>
+    <button data-view="process" class="nav"><span class="nav-icon">↗</span> Process Studio</button>
+    <button data-view="dashboard" class="nav"><span class="nav-icon">▥</span> Performance</button>
+  </nav>
+  <div class="sidebar-bottom"><span class="dot"></span> Lokaler Workspace <small>Version 1.0 · Demo & eigene Daten</small></div>
+</aside>
+<main>
+<header class="topbar"><span class="breadcrumb">Pantra Lab <span>/</span> <b id="crumb">Übersicht</b></span><span class="local-tag"><span class="dot"></span> Local-first</span></header>
+<div id="notice" role="status" aria-live="polite"></div>
+<section id="home" class="view">
+  <div class="hero"><div><div class="eyebrow">PORTFOLIO / DIGITAL TRANSFORMATION</div><h1>Geschäftsprobleme.<br>Technisch gelöst.</h1><p>Drei Praxisprojekte – von der Dokumentenprüfung bis zur datenbasierten Entscheidung.</p><button class="primary" data-open="construction">Construction Lab starten <span>→</span></button></div>
+  <div class="hero-visual"><div class="hero-grid"></div><div class="node n-a">INPUT<br><strong>Dokumente</strong></div><div class="node n-b">ANALYSE<br><strong>Prozesse</strong></div><div class="node n-c">OUTPUT<br><strong>Kennzahlen</strong></div><div class="line l-a"></div><div class="line l-b"></div><div class="line l-c"></div><div class="core">P</div></div></div>
+  <div class="section-head"><h2>Projekte</h2><span>Öffnen, ausprobieren, exportieren</span></div>
+  <div class="project-grid">
+    <article class="project-card"><div class="mini-visual doc-vis"><div class="paper"><i></i><i></i><i></i><span>PDF</span></div><div class="finding"><span>!</span><div><b>Projekt-Nr.</b><small>Abweichung gefunden</small></div></div></div><div class="card-copy"><span class="pill">Python · RAG · BIM</span><h3>Construction Intelligence</h3><p>Dokumente klassifizieren, Metadaten prüfen und mit belegten Fundstellen recherchieren.</p><button class="text-btn" data-open="construction">Projekt öffnen →</button></div></article>
+    <article class="project-card"><div class="mini-visual proc-vis"><div class="flow-node">Anfrage</div><div class="arrow">→</div><div class="flow-node accent">Prüfung</div><div class="arrow">→</div><div class="flow-node">Angebot</div></div><div class="card-copy"><span class="pill">BPMN · Wirtschaftlichkeit</span><h3>Process Transformation</h3><p>IST- und SOLL-Prozess vergleichen, Automatisierung bewerten und BPMN exportieren.</p><button class="text-btn" data-open="process">Projekt öffnen →</button></div></article>
+    <article class="project-card"><div class="mini-visual dash-vis"><div><small>MONATSUMSATZ</small><strong>54.500 €</strong></div><div class="mini-bars"><i style="height:30%"></i><i style="height:48%"></i><i style="height:42%"></i><i style="height:65%"></i><i style="height:80%"></i><i style="height:94%"></i></div></div><div class="card-copy"><span class="pill">SQL · BI · KPI</span><h3>Business Performance</h3><p>Geschäftskennzahlen aus CSV-Daten berechnen und Szenarien vergleichen.</p><button class="text-btn" data-open="dashboard">Projekt öffnen →</button></div></article>
+  </div>
+  <div class="bottom-note"><strong>Dein Portfolio bleibt nachvollziehbar.</strong> Alle Beispieldaten sind synthetisch. Die App funktioniert ohne Cloud-Konto; Integrationsvorlagen sind im Projektordner enthalten.</div>
+</section>
+<section id="construction" class="view" hidden>
+  <div class="page-head"><div><div class="eyebrow">CONSTRUCTION INTELLIGENCE</div><h1>Bauunterlagen prüfen</h1><p>Vollständigkeit, Projektmetadaten, IFC-Strukturhinweise und belegte Dokumentsuche.</p></div><button class="secondary" id="demo-doc">Demo-Dateien laden</button></div>
+  <div class="two-col">
+    <div class="panel"><h2>Projektunterlagen</h2><label class="upload" for="files"><span class="upload-icon">↑</span><b>Dateien auswählen</b><small>PDF, TXT, MD oder IFC · max. 8 MB je Datei</small></label><input id="files" type="file" multiple accept=".pdf,.txt,.md,.ifc" hidden><div id="file-list" class="file-list">Noch keine Dateien ausgewählt.</div><button id="run-doc" class="primary full">Prüfung starten</button></div>
+    <div class="panel"><h2>Prüfumfang</h2><p class="muted">Welche Unterlagen erwartest du?</p><div id="required-list" class="check-list"></div><div class="hint">Regelbasierte Vorprüfung, keine fachliche Bau- oder IFC-Freigabe. Fehlende Texterkennung und Klassifizierungsfehler sind möglich.</div></div>
+  </div>
+  <div id="doc-result" hidden>
+    <div class="section-head"><h2>Prüfergebnis</h2><div class="button-row"><button id="export-doc" class="secondary small">Bericht CSV</button><button id="export-corpus" class="secondary small">Textstellen JSON</button></div></div><div id="doc-kpis" class="kpi-grid"></div>
+    <div class="two-col result-col"><div class="panel"><h2>Feststellungen</h2><div id="findings"></div></div><div class="panel"><h2>Soll-Unterlagen</h2><div id="check-results"></div><h2 class="subhead">Dateien & Metadaten</h2><div id="documents"></div></div></div>
+    <div class="panel"><div class="section-head"><div><h2>Dokumente befragen</h2><p class="muted">Relevante Textstellen zuerst; optional lokal generierte Antwort mit Ollama.</p></div></div><div class="query-row"><input id="query" placeholder="z. B. Welche Projektnummer hat das Leistungsverzeichnis?"><button class="primary" id="search-doc">Suchen</button></div><div class="ai-controls"><label><input type="checkbox" id="use-model"> Ollama-Antwort generieren</label><input id="model" value="qwen3.5:9b" aria-label="Ollama Modell"></div><div id="search-results"></div></div>
+  </div>
+</section>
+<section id="process" class="view" hidden>
+  <div class="page-head"><div><div class="eyebrow">PROCESS TRANSFORMATION STUDIO</div><h1>Prozesse optimieren</h1><p>Arbeitszeit quantifizieren, IST- und SOLL-Modelle vergleichen und die Wirtschaftlichkeit abschätzen.</p></div><button class="secondary" id="demo-process">Beispiel zurücksetzen</button></div>
+  <div class="panel"><label class="field-label" for="process-name">Prozessname</label><input id="process-name" class="wide" placeholder="Prozessname"><div class="assumptions">
+    <label>Vorgänge / Monat<input id="volume" type="number" min="0" step="1"></label><label>Stundensatz (€)<input id="rate" type="number" min="0" step="0.01"></label><label>Einmalige Kosten (€)<input id="setup" type="number" min="0" step="0.01"></label><label>Laufende Kosten / Monat (€)<input id="recurring" type="number" min="0" step="0.01"></label></div>
+    <div class="section-head"><h2>Prozessschritte</h2><button class="secondary small" id="add-step">+ Schritt</button></div><div class="table-wrap"><table class="edit-table"><thead><tr><th>Schritt</th><th>Rolle</th><th>IST min</th><th>SOLL min</th><th>Automatisierungsansatz</th><th></th></tr></thead><tbody id="steps"></tbody></table></div><div class="button-row"><button id="run-process" class="primary">Berechnen</button><button id="export-process" class="secondary">Case Study JSON</button><label class="secondary file-button">JSON importieren<input id="import-process" type="file" accept=".json" hidden></label></div>
+  </div>
+  <div id="process-result" hidden><div class="section-head"><h2>Wirtschaftlichkeit</h2><span>Szenario · Annahmen, keine gemessenen Einsparungen</span></div><div id="proc-kpis" class="kpi-grid"></div>
+  <div class="panel"><div class="section-head"><h2>IST vs. SOLL</h2><div class="button-row"><button id="bpmn-before" class="secondary small">IST .bpmn</button><button id="bpmn-after" class="secondary small">SOLL .bpmn</button></div></div><div id="flow-before" class="process-flow"></div><div id="flow-after" class="process-flow"></div><div id="process-bars"></div><p class="hint">Zeitbasierte Kapazitätseffekte sind nicht automatisch zahlungswirksame Kosteneinsparungen. Die BPMN-Exporte bilden einen linearen Prozess ab; komplexe Gateways und Ausnahmen müssen ergänzt werden.</p></div></div>
+</section>
+<section id="dashboard" class="view" hidden>
+  <div class="page-head"><div><div class="eyebrow">BUSINESS PERFORMANCE</div><h1>Management-Dashboard</h1><p>Finanz- und Kapazitätskennzahlen mit dynamischen Szenarien.</p></div><div class="button-row"><label class="secondary file-button">CSV importieren<input id="import-dashboard" type="file" accept=".csv" hidden></label><button id="demo-dashboard" class="secondary">Demo laden</button></div></div>
+  <div class="panel filter-panel"><div class="filter-row"><label>Von<select id="start-month"></select></label><label>Bis<select id="end-month"></select></label><label>Umsatzänderung <b id="growth-val">0%</b><input id="growth" type="range" min="-30" max="40" value="0"></label><label>Personalkostenänderung <b id="cost-val">0%</b><input id="cost-change" type="range" min="-20" max="30" value="0"></label><button id="export-dashboard" class="secondary">CSV exportieren</button></div><p id="data-source" class="muted"></p></div>
+  <div id="dash-result" hidden><div id="dash-kpis" class="kpi-grid"></div><div class="chart-grid"><div class="panel chart-panel"><div class="section-head"><h2>Umsatz & Kosten</h2><span class="legend"><i class="blue"></i> Umsatz <i class="teal"></i> Kosten</span></div><div id="revenue-chart"></div></div><div class="panel"><h2>Kostenstruktur</h2><div id="cost-structure"></div></div></div>
+  <div class="two-col"><div class="panel"><h2>Szenario-Analyse</h2><div id="scenario"></div><p class="hint">Reine Sensitivitätsrechnung: Umsatz und Personalkosten ändern sich, übrige Größen bleiben konstant.</p></div><div class="panel"><h2>Kapazität & Kunden</h2><div id="capacity"></div></div></div>
+  <div class="panel"><h2>Monatsdaten</h2><div class="table-wrap"><table><thead><tr><th>Monat</th><th>Umsatz</th><th>Kosten</th><th>Ergebnis</th><th>Kunden</th><th>Auslastung</th></tr></thead><tbody id="dash-table"></tbody></table></div></div></div>
+</section>
+<footer>Pantra Portfolio Lab · Omar Azizi · Lokaler Demonstrator</footer>
+</main>
+</div>
+</body></html>

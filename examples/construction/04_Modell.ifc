@@ -1,0 +1,10 @@
+ISO-10303-21;
+HEADER;
+FILE_DESCRIPTION(('Synthetic structure test'),'2;1');
+FILE_NAME('Demo.ifc','2026-12-01',('Demo'),('Demo'),'Example','Example','');
+FILE_SCHEMA(('IFC4'));
+ENDSEC;
+DATA;
+#1=IFCPROJECT('0000000000000000000001',$,'Musterquartier Nord',$,$,$,$,$,$);
+ENDSEC;
+END-ISO-10303-21;

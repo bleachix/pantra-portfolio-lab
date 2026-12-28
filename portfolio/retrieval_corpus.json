@@ -1,0 +1,157 @@
+{
+  "documents": [
+    {
+      "name": "01_Grundriss.pdf",
+      "type": "Pläne",
+      "pages": 1,
+      "chars": 270,
+      "fields": {
+        "Projekt": [
+          {
+            "file": "01_Grundriss.pdf",
+            "page": 1,
+            "text": "Projekt: Musterquartier Nord",
+            "value": "Musterquartier Nord"
+          }
+        ],
+        "Projektnummer": [
+          {
+            "file": "01_Grundriss.pdf",
+            "page": 1,
+            "text": "Projekt-Nr: MQ-2026-01",
+            "value": "MQ-2026-01"
+          }
+        ],
+        "Revision": [
+          {
+            "file": "01_Grundriss.pdf",
+            "page": 1,
+            "text": "Revision: A",
+            "value": "A"
+          }
+        ],
+        "Datum": [
+          {
+            "file": "01_Grundriss.pdf",
+            "page": 1,
+            "text": "Datum: 2026-12-01",
+            "value": "2026-12-01"
+          }
+        ]
+      },
+      "error": null
+    },
+    {
+      "name": "02_Leistungsverzeichnis.pdf",
+      "type": "Leistungsverzeichnis",
+      "pages": 1,
+      "chars": 272,
+      "fields": {
+        "Projekt": [
+          {
+            "file": "02_Leistungsverzeichnis.pdf",
+            "page": 1,
+            "text": "Projekt: Musterquartier Nord",
+            "value": "Musterquartier Nord"
+          }
+        ],
+        "Projektnummer": [
+          {
+            "file": "02_Leistungsverzeichnis.pdf",
+            "page": 1,
+            "text": "Projekt-Nr: MQ-2026-02",
+            "value": "MQ-2026-02"
+          }
+        ],
+        "Revision": [
+          {
+            "file": "02_Leistungsverzeichnis.pdf",
+            "page": 1,
+            "text": "Revision: B",
+            "value": "B"
+          }
+        ],
+        "Datum": [
+          {
+            "file": "02_Leistungsverzeichnis.pdf",
+            "page": 1,
+            "text": "Datum: 2026-12-03",
+            "value": "2026-12-03"
+          }
+        ]
+      },
+      "error": null
+    },
+    {
+      "name": "03_AIA.pdf",
+      "type": "BIM-Anforderungen",
+      "pages": 1,
+      "chars": 301,
+      "fields": {
+        "Projekt": [
+          {
+            "file": "03_AIA.pdf",
+            "page": 1,
+            "text": "Projekt: Musterquartier Nord",
+            "value": "Musterquartier Nord"
+          }
+        ],
+        "Projektnummer": [
+          {
+            "file": "03_AIA.pdf",
+            "page": 1,
+            "text": "Projekt-Nr: MQ-2026-01",
+            "value": "MQ-2026-01"
+          }
+        ],
+        "Revision": [
+          {
+            "file": "03_AIA.pdf",
+            "page": 1,
+            "text": "Revision: A",
+            "value": "A"
+          }
+        ],
+        "Datum": [
+          {
+            "file": "03_AIA.pdf",
+            "page": 1,
+            "text": "Datum: 2026-12-01",
+            "value": "2026-12-01"
+          }
+        ]
+      },
+      "error": null
+    },
+    {
+      "name": "04_Modell.ifc",
+      "type": "IFC-Modell",
+      "pages": 1,
+      "chars": 293,
+      "fields": {},
+      "error": null
+    }
+  ],
+  "corpus": [
+    {
+      "file": "01_Grundriss.pdf",
+      "page": 1,
+      "text": "GRUNDRISS – Beispielprojekt\nProjekt: Musterquartier Nord\nProjekt-Nr: MQ-2026-01\nRevision: A\nDatum: 2026-12-01\nEbene: Erdgeschoss\nFläche: 420 m²\nPlaner: Demo Architektur\nFensterbrüstung: 90 cm\nFreigabestatus: Entwurf\nSynthetische Testunterlage – nicht zur Bauausführung."
+    },
+    {
+      "file": "02_Leistungsverzeichnis.pdf",
+      "page": 1,
+      "text": "LEISTUNGSVERZEICHNIS – Demo\nProjekt: Musterquartier Nord\nProjekt-Nr: MQ-2026-02\nRevision: B\nDatum: 2026-12-03\nPos. 01: Erdarbeiten, 120 m³\nPos. 02: Stahlbeton, 80 m³\nPos. 03: Innenwände, 240 m²\nFreigabestatus: Entwurf\nSynthetische Testunterlage – nicht zur Bauausführung."
+    },
+    {
+      "file": "03_AIA.pdf",
+      "page": 1,
+      "text": "BIM-ANFORDERUNGEN (AIA) – Demo\nProjekt: Musterquartier Nord\nProjekt-Nr: MQ-2026-01\nRevision: A\nDatum: 2026-12-01\nAustauschformat: IFC4\nModelle monatlich bereitstellen\nJedes Modell enthält eine Projektkennung.\nKoordinaten und Dateinamen gemäß BAP.\nSynthetische Testunterlage – nicht zur Bauausführung."
+    },
+    {
+      "file": "04_Modell.ifc",
+      "page": 1,
+      "text": "ISO-10303-21;\nHEADER;\nFILE_DESCRIPTION(('Synthetic structure test'),'2;1');\nFILE_NAME('Demo.ifc','2026-12-01',('Demo'),('Demo'),'Example','Example','');\nFILE_SCHEMA(('IFC4'));\nENDSEC;\nDATA;\n#1=IFCPROJECT('0000000000000000000001',$,'Musterquartier Nord',$,$,$,$,$,$);\nENDSEC;\nEND-ISO-10303-21;"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+// Create these measures individually in Power BI Desktop.
+// Name imported table BusinessMonthly. Set numeric columns to decimal/whole number.
+// Add a Date column based on monat + "-01" in Power Query. Use it as a month axis.
+Umsatz = SUM(BusinessMonthly[umsatz])
+Personalkosten = SUM(BusinessMonthly[personal])
+Materialkosten = SUM(BusinessMonthly[material])
+Sonstige Kosten = SUM(BusinessMonthly[sonstige])
+Gesamtkosten = [Personalkosten] + [Materialkosten] + [Sonstige Kosten]
+Operatives Ergebnis = [Umsatz] - [Gesamtkosten]
+Ergebnismarge = DIVIDE([Operatives Ergebnis], [Umsatz])
+Abrechenbare Stunden = SUM(BusinessMonthly[abrechenbare_stunden])
+Kapazität = SUM(BusinessMonthly[kapazitaet_stunden])
+Auslastung = DIVIDE([Abrechenbare Stunden], [Kapazität])
+Kunden Durchschnitt = AVERAGE(BusinessMonthly[kunden])
+Kunden letzter Monat =
+VAR LastMonth = MAX(BusinessMonthly[monat])
+RETURN CALCULATE(MAX(BusinessMonthly[kunden]), BusinessMonthly[monat] = LastMonth)

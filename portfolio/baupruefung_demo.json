@@ -1,0 +1,188 @@
+{
+  "documents": [
+    {
+      "name": "01_Grundriss.pdf",
+      "type": "Pläne",
+      "pages": 1,
+      "chars": 270,
+      "fields": {
+        "Projekt": [
+          {
+            "file": "01_Grundriss.pdf",
+            "page": 1,
+            "text": "Projekt: Musterquartier Nord",
+            "value": "Musterquartier Nord"
+          }
+        ],
+        "Projektnummer": [
+          {
+            "file": "01_Grundriss.pdf",
+            "page": 1,
+            "text": "Projekt-Nr: MQ-2026-01",
+            "value": "MQ-2026-01"
+          }
+        ],
+        "Revision": [
+          {
+            "file": "01_Grundriss.pdf",
+            "page": 1,
+            "text": "Revision: A",
+            "value": "A"
+          }
+        ],
+        "Datum": [
+          {
+            "file": "01_Grundriss.pdf",
+            "page": 1,
+            "text": "Datum: 2026-12-01",
+            "value": "2026-12-01"
+          }
+        ]
+      },
+      "error": null
+    },
+    {
+      "name": "02_Leistungsverzeichnis.pdf",
+      "type": "Leistungsverzeichnis",
+      "pages": 1,
+      "chars": 272,
+      "fields": {
+        "Projekt": [
+          {
+            "file": "02_Leistungsverzeichnis.pdf",
+            "page": 1,
+            "text": "Projekt: Musterquartier Nord",
+            "value": "Musterquartier Nord"
+          }
+        ],
+        "Projektnummer": [
+          {
+            "file": "02_Leistungsverzeichnis.pdf",
+            "page": 1,
+            "text": "Projekt-Nr: MQ-2026-02",
+            "value": "MQ-2026-02"
+          }
+        ],
+        "Revision": [
+          {
+            "file": "02_Leistungsverzeichnis.pdf",
+            "page": 1,
+            "text": "Revision: B",
+            "value": "B"
+          }
+        ],
+        "Datum": [
+          {
+            "file": "02_Leistungsverzeichnis.pdf",
+            "page": 1,
+            "text": "Datum: 2026-12-03",
+            "value": "2026-12-03"
+          }
+        ]
+      },
+      "error": null
+    },
+    {
+      "name": "03_AIA.pdf",
+      "type": "BIM-Anforderungen",
+      "pages": 1,
+      "chars": 301,
+      "fields": {
+        "Projekt": [
+          {
+            "file": "03_AIA.pdf",
+            "page": 1,
+            "text": "Projekt: Musterquartier Nord",
+            "value": "Musterquartier Nord"
+          }
+        ],
+        "Projektnummer": [
+          {
+            "file": "03_AIA.pdf",
+            "page": 1,
+            "text": "Projekt-Nr: MQ-2026-01",
+            "value": "MQ-2026-01"
+          }
+        ],
+        "Revision": [
+          {
+            "file": "03_AIA.pdf",
+            "page": 1,
+            "text": "Revision: A",
+            "value": "A"
+          }
+        ],
+        "Datum": [
+          {
+            "file": "03_AIA.pdf",
+            "page": 1,
+            "text": "Datum: 2026-12-01",
+            "value": "2026-12-01"
+          }
+        ]
+      },
+      "error": null
+    },
+    {
+      "name": "04_Modell.ifc",
+      "type": "IFC-Modell",
+      "pages": 1,
+      "chars": 293,
+      "fields": {},
+      "error": null
+    }
+  ],
+  "findings": [
+    {
+      "severity": "error",
+      "title": "Widersprüchliche Angabe: Projektnummer",
+      "detail": "Mehrere unterschiedliche beschriftete Werte erkannt. Manuell abgleichen.",
+      "refs": [
+        {
+          "file": "01_Grundriss.pdf",
+          "page": 1,
+          "text": "Projekt-Nr: MQ-2026-01",
+          "value": "MQ-2026-01"
+        },
+        {
+          "file": "02_Leistungsverzeichnis.pdf",
+          "page": 1,
+          "text": "Projekt-Nr: MQ-2026-02",
+          "value": "MQ-2026-02"
+        },
+        {
+          "file": "03_AIA.pdf",
+          "page": 1,
+          "text": "Projekt-Nr: MQ-2026-01",
+          "value": "MQ-2026-01"
+        }
+      ]
+    }
+  ],
+  "checklist": [
+    {
+      "type": "Pläne",
+      "present": true
+    },
+    {
+      "type": "Leistungsverzeichnis",
+      "present": true
+    },
+    {
+      "type": "BIM-Anforderungen",
+      "present": true
+    },
+    {
+      "type": "IFC-Modell",
+      "present": true
+    }
+  ],
+  "summary": {
+    "files": 4,
+    "readable": 4,
+    "required": 4,
+    "present": 4,
+    "errors": 1,
+    "warnings": 0
+  }
+}
