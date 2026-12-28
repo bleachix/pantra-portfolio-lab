@@ -6,9 +6,11 @@ A local, reproducible web application exploring three business problems at the i
 
 ![Architecture: browser, HTTP API and three Python modules](docs/architecture.svg)
 
+[![Verify portfolio](https://github.com/bleachix/pantra-portfolio-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/bleachix/pantra-portfolio-lab/actions/workflows/ci.yml)
+
 ## See the results in 90 seconds
 
-Open [the browser-based showcase](docs/index.html) locally (no installation required) to explore the generated demo output and change process assumptions. This is also ready for GitHub Pages; it replays actual synthetic demo results rather than exposing the Python service to the internet.
+**[Launch the live interactive showcase](https://bleachix.github.io/pantra-portfolio-lab/)** — no installation required. Explore the generated demo output and change process assumptions. It replays actual synthetic demo results rather than exposing the Python service to the internet.
 
 | Use case | What the local prototype does | Reproduced demo result |
 |---|---|---|
@@ -41,7 +43,7 @@ node --check web/app.js             # optional, requires Node
 node tests/test_showcase.js         # static showcase calculator and DOM harness
 ```
 
-**Release verification:** 24 Python unit and HTTP tests passed locally on 28 December 2026; all three demo outputs were reproduced and SQL totals matched the dashboard. JavaScript syntax checked; static showcase calculator and a minimal DOM/event harness passed (not a browser test). The optional Playwright end-to-end test is included but **not verified in the build environment** (the Chromium executable was missing and browser download blocked). GitHub Actions configuration is included but has not yet run remotely.
+**Release verification:** 24 Python unit and HTTP tests passed locally on 28 December 2026; all three demo outputs were reproduced and SQL totals matched the dashboard. JavaScript syntax checked; static showcase calculator and a minimal DOM/event harness passed (not a browser test). [GitHub Actions verification](https://github.com/bleachix/pantra-portfolio-lab/actions/runs/52200228860) passed on Python 3.10 and 3.12, including the Playwright browser end-to-end smoke test. The public GitHub Pages scenario calculator was also tested live with changed inputs and reset to the verified baseline. Vendor integrations are not live verified.
 
 ## Case studies
 
